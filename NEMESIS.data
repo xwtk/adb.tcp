@@ -1,0 +1,17 @@
+[nemesis]
+version=1.1
+id=adb.tcp
+name=Enable ADB accessibility
+type=application
+package-version=1.1.0
+short-desc="Enables the ADB menu access in Engineering Mode."
+os=any
+models=any
+preinstall=scripts/pre.sh
+postinstall=scripts/post.sh
+preuninstall=scripts/preun.sh
+
+[app.0]
+kind=sh
+path=bin/status.sh
+uid=root
