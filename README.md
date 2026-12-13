@@ -5,10 +5,9 @@ Enables the ADB menu access in Engineering Mode.
 A [NEMESIS](https://github.com/xwtk/hmg_nemesis) package (`id=adb.tcp`) for the Gen5W head unit. Install it from the NEMESIS Package Store.
 
 It uses LivePatch: an empty `com.hkmc.software.engineermode.adb_hide.xml` in place of the stock one, and
-`persist.service.adb.tcp.enable=1`, `service.adb.tcp.port=5555` and `ro.adb.secure=0` (adbd restarts). `/system`
-is not written. The head unit reboots after install, because PackageManager reads the permission XMLs only at boot.
-While this package is installed, NEMESIS Manager's own ADB switch can't turn ADB off. Uninstall the 1.x release
-(which edited `/system` in place) before installing 2.x.
+`ro.adb.secure=0` (adbd restarts). `/system` is not written. The head unit reboots after install, because
+PackageManager reads the permission XMLs only at boot. Wireless ADB is not turned on by this package (2.0.1, xwtk/hmg_nemesis#190):
+use NEMESIS Manager › ADB. Uninstall the 1.x release (which edited `/system` in place) before installing 2.x.
 
 ## Building
 
